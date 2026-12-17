@@ -1,12 +1,12 @@
 ﻿# KothaBoli installer / dmg integrity
 # Windows:  certutil -hashfile KothaBoli-Setup.exe SHA256
-# Mac:      shasum -a 256 KothaBoli-1.3.1-*.dmg
+# Mac:      shasum -a 256 KothaBoli-1.3.2-*.dmg
 # A matching hash proves the installer is exactly the one we published.
 # NOTE: the hash changes with every version - always take the latest file
-# (Windows exe: downloads/ - Mac dmg: GitHub release v1.3.1).
+# (Windows exe: downloads/ - Mac dmg: GitHub release v1.3.2).
 
-# KothaBoli-Setup.exe  (v1.3.1, Windows, local-AI engine)
-SHA256: 02E6C5E3F26654F49FC6B4FBF296D418426A0543DD170408910FDED9BE077A8F
+# KothaBoli-Setup.exe  (v1.3.2, Windows, local-AI hybrid engine)
+SHA256: 22F213DA6DADF4AF5ADEA56AE63824551AA8D2FB1BE6438852356D428734562A
 MD5:    (verify with certutil if needed)
 
 # KothaBoli-1.3.1-arm64.dmg  (v1.3.1, Mac Apple Silicon M1/M2/M3/M4)
