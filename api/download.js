@@ -44,9 +44,9 @@ module.exports = async (req, res) => {
   // ship as release assets (public download URLs), matching how the
   // Windows exe was first shipped.
   const MAC_ARM_URL = process.env.MAC_ARM_URL
-    || "https://github.com/ahmad15earn/KothaBoli-website/releases/download/v1.3.1/KothaBoli-1.3.1-arm64.dmg";
+    || "https://github.com/ahmad15earn/KothaBoli-website/releases/download/v1.3.2/KothaBoli-1.3.2-arm64.dmg";
   const MAC_INTEL_URL = process.env.MAC_INTEL_URL
-    || "https://github.com/ahmad15earn/KothaBoli-website/releases/download/v1.3.1/KothaBoli-1.3.1-x86_64.dmg";
+    || "https://github.com/ahmad15earn/KothaBoli-website/releases/download/v1.3.2/KothaBoli-1.3.2-x86_64.dmg";
   const plat = String((body && body.platform) || "win");
   let link, intelUrl = null;
   if (plat === "mac-arm") {
